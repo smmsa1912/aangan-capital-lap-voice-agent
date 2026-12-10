@@ -1,0 +1,3 @@
+/prompts/system.md text eol=lf
+/tests/scenarios.json text eol=lf
+/baseline/** text eol=lf

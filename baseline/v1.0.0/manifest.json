@@ -1,0 +1,19 @@
+{
+  "prompt_version": "v1.0.0",
+  "scenario_matrix_version": "v1.0.0",
+  "frozen_at_ist": "2026-12-10T13:22:36+05:30",
+  "scenario_count": 87,
+  "per_turn_expectation_sets": 157,
+  "artifacts": [
+    {
+      "canonical": "prompts/system.md",
+      "frozen": "baseline/v1.0.0/system.md",
+      "sha256": "54ec86609cfb392246b8791dae695d3a874a54a8dd23761ea926f79c25645e7e"
+    },
+    {
+      "canonical": "tests/scenarios.json",
+      "frozen": "baseline/v1.0.0/scenarios.json",
+      "sha256": "48f1a6ea8aa067074a36cb25095389faa61b7ce4e3d944c02108c8cdd07a8bfe"
+    }
+  ]
+}
